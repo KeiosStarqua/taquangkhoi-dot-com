@@ -2,7 +2,7 @@
 	"meta": {
 		"home": {
 			"title": "Tạ Quang Khôi — Kỹ sư phần mềm · AI/R&D · Builder",
-			"description": "Kỹ sư phần mềm và Đồng sáng lập OpenFarm từ Việt Nam. Xây dựng phần mềm và hệ thống thông minh ở giao điểm giữa kỹ thuật và nghiên cứu: AI agent, trí tuệ cho bản vẽ kỹ thuật, và điện toán lượng tử."
+			"description": "Kỹ sư phần mềm và Nhà sáng lập Kon từ Việt Nam. Xây dựng phần mềm và hệ thống thông minh ở giao điểm giữa kỹ thuật và nghiên cứu: AI agent, trí tuệ cho bản vẽ kỹ thuật, và điện toán lượng tử."
 		},
 		"about": {
 			"title": "Giới thiệu — Tạ Quang Khôi",
@@ -10,7 +10,7 @@
 		},
 		"experience": {
 			"title": "Kinh nghiệm — Tạ Quang Khôi",
-			"description": "Lộ trình sự nghiệp của Tạ Quang Khôi — Đồng sáng lập tại OpenFarm, Kỹ sư phần mềm tại True Technology Co., Ltd., và tốt nghiệp Đại học Bà Rịa - Vũng Tàu."
+			"description": "Lộ trình sự nghiệp của Tạ Quang Khôi — Nhà sáng lập tại Kon, Kỹ sư phần mềm tại True Technology Co., Ltd., và tốt nghiệp Đại học Bà Rịa - Vũng Tàu."
 		},
 		"research": {
 			"title": "Nghiên cứu — Tạ Quang Khôi",
@@ -30,7 +30,7 @@
 		"titleLead": "Tạ Quang",
 		"titleAccent": "Khôi",
 		"tagline": "Xây dựng <0>phần mềm</0>. Khám phá <0>trí tuệ</0>. Biến nghiên cứu thành hệ thống.",
-		"bio": "Đồng sáng lập <0>OpenFarm</0>, sau gần bốn năm làm kỹ sư phần mềm tại <1>True Technology</1>. Tôi xây dựng phần mềm và hệ thống thông minh ở nơi kỹ thuật gặp nghiên cứu. Hiện tại là AI agent, P&ID Digitizer cho bản vẽ kỹ thuật, và điện toán lượng tử.",
+		"bio": "Nhà sáng lập <0>Kon</0>, sau gần bốn năm làm kỹ sư phần mềm tại <1>True Technology</1>. Tôi xây dựng phần mềm và hệ thống thông minh ở nơi kỹ thuật gặp nghiên cứu. Hiện tại là AI agent, P&ID Digitizer cho bản vẽ kỹ thuật, và điện toán lượng tử.",
 		"collab": "sẵn sàng hợp tác",
 		"quote": "Sự tò mò xây nên những thế giới tốt hơn.",
 		"cta": {
@@ -50,13 +50,13 @@
 			"idle": "cuộn file, rồi bấm Chạy"
 		},
 		"rails": [
-			{ "verb": "Xây dựng", "title": "OpenFarm" },
+			{ "verb": "Xây dựng", "title": "Kon" },
 			{ "verb": "Nghiên cứu", "title": "AI Agent" },
 			{ "verb": "Số hóa", "title": "Bản vẽ kỹ thuật" },
 			{ "verb": "Khám phá", "title": "Điện toán lượng tử" }
 		],
 		"statusBar": [
-			{ "label": "Hiện tại", "value": "Đồng sáng lập @ OpenFarm" },
+			{ "label": "Hiện tại", "value": "Nhà sáng lập @ Kon" },
 			{
 				"label": "Trọng tâm",
 				"value": "AI Agent · Trí tuệ kỹ thuật · Lượng tử"
@@ -154,7 +154,7 @@
 			},
 			"companies": {
 				"value": "2 công ty",
-				"label": "Đã làm việc và đồng sáng lập"
+				"label": "Đã làm việc và sáng lập"
 			},
 			"degree": {
 				"value": "1 bằng cấp",
@@ -192,23 +192,23 @@
 			}
 		},
 		"entries": {
-			"openfarm": {
-				"role": "Đồng sáng lập",
-				"org": "OpenFarm",
+			"kon": {
+				"role": "Nhà sáng lập",
+				"org": "Kon",
 				"location": "TP. Hồ Chí Minh, Việt Nam · Hybrid",
 				"period": "09/2026 - Hiện tại · 1 tháng",
-				"desc": "Đồng sáng lập OpenFarm, công ty công nghệ tập trung vào truy xuất nguồn gốc nông nghiệp, AI và danh tính phi tập trung cho chuỗi cung ứng thực tế.",
+				"desc": "Sáng lập Kon, trợ lý hoạt động qua Zalo và các kênh khác: bạn nhắn tin hoặc gọi như trò chuyện với người, Kon dùng điện thoại và máy tính để xử lý công việc hằng ngày.",
 				"tags": [
 					"AI",
+					"AI Agent",
 					"Phát triển sản phẩm",
 					"Kiến trúc hệ thống",
-					"Nông nghiệp",
 					"Xây dựng đội ngũ"
 				],
 				"highlightsLabel": "Dự án tiêu biểu",
 				"highlights": [
-					"Nền tảng OpenFarm",
-					"OpenFarm Trust",
+					"Nền tảng Kon",
+					"Kênh Zalo & thoại",
 					"P&ID Digitizer (R&D)",
 					"AI Agent & Hạ tầng"
 				]
@@ -467,6 +467,17 @@
 				"Tự động tải transcript qua TranscriptAPI",
 				"Lưu cục bộ với IndexedDB — dữ liệu của bạn, thuộc về bạn",
 				"Backend đồng bộ tùy chọn cho đa thiết bị"
+			]
+		},
+		"kon": {
+			"name": "Kon",
+			"tagline": "Trợ lý riêng cho công việc hằng ngày — nhắn tin hoặc gọi như trò chuyện với mọi người.",
+			"description": "Kon là nền tảng agent cho Zalo và các kênh khác. Không có ứng dụng mới nào phải học: bạn chỉ cần nhắn tin hoặc gọi cho Kon như cách trò chuyện với mọi người, Kon dùng điện thoại và máy tính để cùng bạn xử lý công việc — tìm quán ăn, lên kế hoạch cho chuyến đi cuối tuần, mua những món cần thiết, đặt lịch hẹn hay gửi một món quà. Xây cho người dùng tại Việt Nam.",
+			"features": [
+				"Nhắn tin hoặc gọi như trò chuyện với mọi người",
+				"Dùng điện thoại và máy tính để xử lý việc",
+				"Tìm quán ăn, lên kế hoạch chuyến đi, đặt lịch hẹn, gửi quà",
+				"Xây cho người dùng tại Việt Nam"
 			]
 		},
 		"open-farm": {
@@ -800,17 +811,17 @@
 		"vi": "Tiếng Việt"
 	},
 	"entities": {
-		"openfarm": {
+		"kon": {
 			"kicker": "Công ty · Hiện tại",
-			"name": "OpenFarm",
-			"subtitle": "Công nghệ nông nghiệp",
+			"name": "Kon",
+			"subtitle": "Trợ lý AI",
 			"status": "Đang xây dựng",
-			"description": "Xây dựng lớp niềm tin và truy xuất nguồn gốc cho nông nghiệp thực tế.",
-			"role": "Đồng sáng lập",
+			"description": "Trợ lý hoạt động qua Zalo và các kênh khác, dùng điện thoại và máy tính để xử lý công việc hằng ngày.",
+			"role": "Nhà sáng lập",
 			"period": "09/2026 – Hiện tại",
-			"tags": ["AI", "Nông nghiệp", "Truy xuất nguồn gốc", "Mã nguồn mở"],
-			"cta": "Xem OpenFarm",
-			"external": "Mở openfarmgroup.com"
+			"tags": ["AI Agent", "Zalo", "Nhắn tin", "Cloudflare Workers"],
+			"cta": "Xem Kon",
+			"external": "Mở kon.starquagroup.com"
 		},
 		"true-technology": {
 			"kicker": "Kinh nghiệm · 2022–2026",

@@ -42,8 +42,8 @@ export const Route = createFileRoute("/$lang/experience")({
 			vi: "Kinh nghiệm — Tạ Quang Khôi",
 		};
 		const descs: Record<string, string> = {
-			en: "Career timeline of Tạ Quang Khôi — Co-Founder at OpenFarm, Software Engineer at True Technology Co., Ltd., and graduate of Ba Ria - Vung Tau University.",
-			vi: "Lộ trình sự nghiệp của Tạ Quang Khôi — Đồng sáng lập tại OpenFarm, Kỹ sư phần mềm tại True Technology Co., Ltd., và tốt nghiệp Đại học Bà Rịa - Vũng Tàu.",
+			en: "Career timeline of Tạ Quang Khôi — Founder at Kon, Software Engineer at True Technology Co., Ltd., and graduate of Ba Ria - Vung Tau University.",
+			vi: "Lộ trình sự nghiệp của Tạ Quang Khôi — Nhà sáng lập tại Kon, Kỹ sư phần mềm tại True Technology Co., Ltd., và tốt nghiệp Đại học Bà Rịa - Vũng Tàu.",
 		};
 
 		const lang = params.lang;

@@ -26,9 +26,9 @@ export type AboutProgram = {
 const ALIAS = "Keios Starqua";
 const LOCATION = "Vietnam";
 const ROLES = ["Software Engineer", "AI/R&D", "Builder"] as const;
-const NOW = "Co-Founder @ OpenFarm";
+const NOW = "Founder @ Kon";
 const FOCUS = [
-	"OpenFarm",
+	"Kon",
 	"AI Agents",
 	"P&ID Digitizer",
 	"Quantum Computing",

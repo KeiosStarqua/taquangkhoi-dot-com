@@ -31,7 +31,7 @@ export const Route = createRootRoute({
 			{
 				name: "description",
 				content:
-					"Software engineer and Co-Founder of OpenFarm from Vietnam. Building software and intelligent systems at the intersection of engineering and research: AI agents, engineering drawing intelligence, and quantum computing.",
+					"Software engineer and Founder of Kon from Vietnam. Building software and intelligent systems at the intersection of engineering and research: AI agents, engineering drawing intelligence, and quantum computing.",
 			},
 			{ name: "author", content: "Tạ Quang Khôi" },
 			{ name: "theme-color", content: "#05080d" },

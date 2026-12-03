@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Inline entities with a dashed underline that open a context card (`<EntityPreview entity="openfarm">`). One component for Home, About, Experience, Projects, and Research.
+Inline entities with a dashed underline that open a context card (`<EntityPreview entity="kon">`). One component for Home, About, Experience, Projects, and Research.
 
 ## Ownership
 

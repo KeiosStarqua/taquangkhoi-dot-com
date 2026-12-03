@@ -8,7 +8,7 @@ import { EMAIL } from "#/data/connect";
 const ROLES = [
 	"Software Engineer",
 	"AI Researcher",
-	"Co-Founder @ OpenFarm",
+	"Founder @ Kon",
 	"Based in Vietnam",
 ] as const;
 

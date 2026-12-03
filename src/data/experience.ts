@@ -13,7 +13,7 @@ export type HighlightLink =
 	| { kind: "product"; productId: string };
 
 export interface ExperienceRecord {
-	id: "openfarm" | "truetech" | "bvu";
+	id: "kon" | "truetech" | "bvu";
 	logo: ExperienceLogo;
 	startYear: number;
 	/** `null` means ongoing ("Present"). */
@@ -24,19 +24,19 @@ export interface ExperienceRecord {
 
 export const experiences: ExperienceRecord[] = [
 	{
-		id: "openfarm",
+		id: "kon",
 		logo: {
 			kind: "image",
-			src: "https://openfarmgroup.com/images/brand/open-farm-logo-512.png",
+			src: "https://kon.starquagroup.com/logo.png",
 		},
 		startYear: 2026,
 		endYear: null,
 		highlightLinks: [
 			{
 				kind: "external",
-				href: "https://openfarmgroup.com/?utm_source=taquangkhoi.com",
+				href: "https://kon.starquagroup.com/?utm_source=taquangkhoi.com",
 			},
-			{ kind: "product", productId: "open-farm" },
+			{ kind: "product", productId: "kon" },
 			null,
 			null,
 		],
@@ -108,13 +108,13 @@ export const techMap: readonly TechSkill[] = [
 		name: "React",
 		category: "frontend",
 		level: "owned",
-		evidence: ["OpenSen", "OpenFarm web", "this site"],
+		evidence: ["OpenSen", "Kon web", "this site"],
 	},
 	{
 		name: "TanStack Start",
 		category: "frontend",
 		level: "owned",
-		evidence: ["this site", "OPFA OS", "OpenFarm web"],
+		evidence: ["this site", "OPFA OS", "Kon web"],
 	},
 	{
 		name: "Cloudflare Workers",
@@ -132,7 +132,7 @@ export const techMap: readonly TechSkill[] = [
 		name: "Tailwind CSS",
 		category: "frontend",
 		level: "shipped",
-		evidence: ["this site", "KT System", "OpenFarm web"],
+		evidence: ["this site", "KT System", "Kon web"],
 	},
 	{
 		name: "HTML & CSS",
@@ -156,19 +156,19 @@ export const techMap: readonly TechSkill[] = [
 		name: "PostgreSQL",
 		category: "backend",
 		level: "shipped",
-		evidence: ["KT System", "OPFA OS", "OpenFarm web"],
+		evidence: ["KT System", "OPFA OS", "Kon web"],
 	},
 	{
 		name: "Drizzle ORM",
 		category: "backend",
 		level: "shipped",
-		evidence: ["KT System", "OPFA OS", "OpenFarm web"],
+		evidence: ["KT System", "OPFA OS", "Kon web"],
 	},
 	{
 		name: "MCP servers",
 		category: "ai",
 		level: "shipped",
-		evidence: ["openai-image-mcp", "OpenFarm web"],
+		evidence: ["openai-image-mcp", "Kon web"],
 	},
 	{
 		name: "Docker",

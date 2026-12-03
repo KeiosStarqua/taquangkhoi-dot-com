@@ -10,7 +10,7 @@ import en from "#/i18n/locales/en.json";
 import vi from "#/i18n/locales/vi.json";
 
 const CANONICAL_ORIGIN = "https://taquangkhoi.com";
-const OPENFARM_URL = "https://openfarmgroup.com/?utm_source=taquangkhoi.com";
+const KON_URL = "https://kon.starquagroup.com/?utm_source=taquangkhoi.com";
 /** `head()` runs outside the i18next provider, so it reads the catalogs directly. */
 const catalogs = { en, vi } as const;
 
@@ -19,7 +19,7 @@ const skillRows = techCategories
 	.map((key) => [key, namesInCategory(key, "shipped")] as const)
 	.filter(([, items]) => items.length > 0);
 
-// Order matches `home.rails`: OpenFarm, AI agents, drawings, quantum.
+// Order matches `home.rails`: Kon, AI agents, drawings, quantum.
 const railIcons = [CubeIcon, ShareIcon, WaveIcon, AudioIcon] as const;
 const statusIcons = [TargetIcon, PinIcon, PulseIcon, PeopleIcon] as const;
 
@@ -42,11 +42,11 @@ export const Route = createFileRoute("/$lang/")({
 				"https://x.com/TaLaTaQuangKhoi",
 				"https://orcid.org/0000-0003-2096-7326",
 			],
-			jobTitle: "Co-Founder",
+			jobTitle: "Founder",
 			worksFor: {
 				"@type": "Organization",
-				name: "OpenFarm",
-				url: OPENFARM_URL,
+				name: "Kon",
+				url: KON_URL,
 			},
 			nationality: "Vietnamese",
 		};
@@ -106,11 +106,7 @@ function Home() {
 						<Trans
 							i18nKey="home.bio"
 							components={[
-								<EntityPreview
-									key="openfarm"
-									entity="openfarm"
-									tone="accent"
-								/>,
+								<EntityPreview key="kon" entity="kon" tone="accent" />,
 								<EntityPreview key="truetech" entity="true-technology" />,
 							]}
 						/>

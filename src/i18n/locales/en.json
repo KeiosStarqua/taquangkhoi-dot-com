@@ -2,7 +2,7 @@
 	"meta": {
 		"home": {
 			"title": "Tạ Quang Khôi — Software Engineer · AI/R&D · Builder",
-			"description": "Software engineer and Co-Founder of OpenFarm from Vietnam. Building software and intelligent systems at the intersection of engineering and research: AI agents, engineering drawing intelligence, and quantum computing."
+			"description": "Software engineer and Founder of Kon from Vietnam. Building software and intelligent systems at the intersection of engineering and research: AI agents, engineering drawing intelligence, and quantum computing."
 		},
 		"about": {
 			"title": "About — Tạ Quang Khôi",
@@ -10,7 +10,7 @@
 		},
 		"experience": {
 			"title": "Experience — Tạ Quang Khôi",
-			"description": "Career timeline of Tạ Quang Khôi — Co-Founder at OpenFarm, Software Engineer at True Technology Co., Ltd., and graduate of Ba Ria - Vung Tau University."
+			"description": "Career timeline of Tạ Quang Khôi — Founder at Kon, Software Engineer at True Technology Co., Ltd., and graduate of Ba Ria - Vung Tau University."
 		},
 		"research": {
 			"title": "Research — Tạ Quang Khôi",
@@ -30,7 +30,7 @@
 		"titleLead": "Tạ Quang",
 		"titleAccent": "Khôi",
 		"tagline": "Building <0>software</0>. Exploring <0>intelligence</0>. Turning research into systems.",
-		"bio": "Co-Founder of <0>OpenFarm</0>, after nearly four years as a software engineer at <1>True Technology</1>. I build software and intelligent systems where engineering meets research. Right now that means AI agents, the P&ID Digitizer for engineering drawings, and quantum computing.",
+		"bio": "Founder of <0>Kon</0>, after nearly four years as a software engineer at <1>True Technology</1>. I build software and intelligent systems where engineering meets research. Right now that means AI agents, the P&ID Digitizer for engineering drawings, and quantum computing.",
 		"collab": "open to collaboration",
 		"quote": "Curiosity builds better worlds.",
 		"cta": {
@@ -50,13 +50,13 @@
 			"idle": "scroll the file, then Run"
 		},
 		"rails": [
-			{ "verb": "Build", "title": "OpenFarm" },
+			{ "verb": "Build", "title": "Kon" },
 			{ "verb": "Research", "title": "AI Agents" },
 			{ "verb": "Digitize", "title": "Engineering Drawings" },
 			{ "verb": "Explore", "title": "Quantum Computing" }
 		],
 		"statusBar": [
-			{ "label": "Now", "value": "Co-Founder @ OpenFarm" },
+			{ "label": "Now", "value": "Founder @ Kon" },
 			{
 				"label": "Focus",
 				"value": "AI Agents · Engineering Intelligence · Quantum"
@@ -154,7 +154,7 @@
 			},
 			"companies": {
 				"value": "2 companies",
-				"label": "Worked and co-founded"
+				"label": "Worked and founded"
 			},
 			"degree": {
 				"value": "1 degree",
@@ -192,23 +192,23 @@
 			}
 		},
 		"entries": {
-			"openfarm": {
-				"role": "Co-Founder",
-				"org": "OpenFarm",
+			"kon": {
+				"role": "Founder",
+				"org": "Kon",
 				"location": "Ho Chi Minh City, Vietnam · Hybrid",
 				"period": "Sep 2026 - Present · 1 mo",
-				"desc": "Co-founding OpenFarm, a technology company focused on agricultural traceability, AI and decentralized identity for real-world supply chains.",
+				"desc": "Founding Kon, an assistant that works through Zalo and other channels: you text or call it like a person, and it uses your phone and computer to get everyday tasks done.",
 				"tags": [
 					"AI",
+					"AI Agents",
 					"Product Development",
 					"System Architecture",
-					"Agriculture",
 					"Team Building"
 				],
 				"highlightsLabel": "Selected Work",
 				"highlights": [
-					"OpenFarm Platform",
-					"OpenFarm Trust",
+					"Kon Platform",
+					"Zalo & Voice Channels",
 					"P&ID Digitizer (R&D)",
 					"AI Agents & Infrastructure"
 				]
@@ -471,6 +471,17 @@
 				"Auto-fetch transcripts via TranscriptAPI",
 				"Local storage with IndexedDB — your data stays yours",
 				"Optional sync backend for multi-device access"
+			]
+		},
+		"kon": {
+			"name": "Kon",
+			"tagline": "Your own assistant for everyday work — message it or call it the way you talk to people.",
+			"description": "Kon is an agent platform for Zalo and other channels. There is no new app to learn: you text or call Kon like a person, and it uses your phone and computer to get the task done — finding a restaurant, planning a weekend trip, buying what you need, booking an appointment, or sending a gift. Built for users in Vietnam.",
+			"features": [
+				"Message or call, like talking to people",
+				"Works on a phone and a computer",
+				"Restaurants, trips, appointments, gifts",
+				"Built for users in Vietnam"
 			]
 		},
 		"open-farm": {
@@ -798,17 +809,17 @@
 		"vi": "Tiếng Việt"
 	},
 	"entities": {
-		"openfarm": {
+		"kon": {
 			"kicker": "Company · Current",
-			"name": "OpenFarm",
-			"subtitle": "Agricultural Technology",
+			"name": "Kon",
+			"subtitle": "AI Assistant",
 			"status": "Building",
-			"description": "Building a trust and traceability layer for real-world agriculture.",
-			"role": "Co-Founder",
+			"description": "An assistant that works through Zalo and other channels, using your phone and computer to get everyday tasks done.",
+			"role": "Founder",
 			"period": "Sep 2026 – Present",
-			"tags": ["AI", "Agriculture", "Traceability", "Open Source"],
-			"cta": "View OpenFarm",
-			"external": "Visit openfarmgroup.com"
+			"tags": ["AI Agents", "Zalo", "Messaging", "Cloudflare Workers"],
+			"cta": "View Kon",
+			"external": "Visit kon.starquagroup.com"
 		},
 		"true-technology": {
 			"kicker": "Experience · 2022–2026",

@@ -87,6 +87,7 @@ const cardMarks: Record<ProjectVisualKind, { icon: LucideIcon; tint: string }> =
 			tint: "bg-fuchsia-500/15 text-fuchsia-400",
 		},
 		"yt-hunter": { icon: Youtube, tint: "bg-red-500/15 text-red-500" },
+		kon: { icon: Bot, tint: "bg-[var(--link-bg-hover)] text-[var(--accent)]" },
 		"open-farm": { icon: Sprout, tint: "bg-emerald-500/15 text-emerald-500" },
 		"pid-digitizer": {
 			icon: ScanLine,

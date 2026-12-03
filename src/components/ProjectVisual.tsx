@@ -15,6 +15,7 @@ const HOME_LAB_SERVICES = [
 export type ProjectVisualKind =
 	| "opensen"
 	| "yt-hunter"
+	| "kon"
 	| "open-farm"
 	| "pid-digitizer"
 	| "agent-workstation"
@@ -39,6 +40,7 @@ export default function ProjectVisual({ kind }: { kind: ProjectVisualKind }) {
 const visuals: Record<ProjectVisualKind, () => ReactNode> = {
 	opensen: OpenSenPhone,
 	"yt-hunter": TranscriptPanel,
+	kon: AgentGraph,
 	"open-farm": FarmScan,
 	"pid-digitizer": PidSheet,
 	"agent-workstation": AgentGraph,

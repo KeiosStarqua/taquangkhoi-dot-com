@@ -40,6 +40,19 @@ export const products: Product[] = [
 		status: "open-source",
 	},
 	{
+		id: "kon",
+		icon: "💬",
+		demo: "https://kon.starquagroup.com/?utm_source=taquangkhoi.com",
+		tags: ["AI Agents", "Zalo", "Messaging", "Cloudflare Workers"],
+		links: [
+			{
+				label: "Website",
+				href: "https://kon.starquagroup.com/?utm_source=taquangkhoi.com",
+			},
+		],
+		status: "active",
+	},
+	{
 		id: "open-farm",
 		icon: "🌾",
 		demo: "https://openfarmgroup.com/?utm_source=taquangkhoi.com",

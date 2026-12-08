@@ -20,6 +20,7 @@ import {
 	Sprout,
 	Star,
 	Stethoscope,
+	Wheat,
 	Youtube,
 } from "lucide-react";
 import type { ReactNode } from "react";
@@ -89,6 +90,10 @@ const cardMarks: Record<ProjectVisualKind, { icon: LucideIcon; tint: string }> =
 		"yt-hunter": { icon: Youtube, tint: "bg-red-500/15 text-red-500" },
 		kon: { icon: Bot, tint: "bg-[var(--link-bg-hover)] text-[var(--accent)]" },
 		"open-farm": { icon: Sprout, tint: "bg-emerald-500/15 text-emerald-500" },
+		"the-last-harvest": {
+			icon: Wheat,
+			tint: "bg-amber-500/15 text-amber-500",
+		},
 		"pid-digitizer": {
 			icon: ScanLine,
 			tint: "bg-sky-500/15 text-sky-400",

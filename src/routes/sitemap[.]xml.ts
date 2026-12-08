@@ -85,6 +85,11 @@ export const Route = createFileRoute("/sitemap.xml")({
 						changefreq: "monthly",
 						priority: "0.7",
 					},
+					{
+						loc: `${CANONICAL_ORIGIN}/en/products/the-last-harvest`,
+						changefreq: "monthly",
+						priority: "0.7",
+					},
 					// Vietnamese
 					{
 						loc: `${CANONICAL_ORIGIN}/vi`,
@@ -128,6 +133,11 @@ export const Route = createFileRoute("/sitemap.xml")({
 					},
 					{
 						loc: `${CANONICAL_ORIGIN}/vi/products/open-farm`,
+						changefreq: "monthly",
+						priority: "0.7",
+					},
+					{
+						loc: `${CANONICAL_ORIGIN}/vi/products/the-last-harvest`,
 						changefreq: "monthly",
 						priority: "0.7",
 					},

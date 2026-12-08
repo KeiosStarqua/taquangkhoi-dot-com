@@ -515,6 +515,45 @@
 					"API mở cho nhà bán lẻ và đơn vị kiểm định an toàn thực phẩm truy vấn trực tiếp provenance trên chain"
 				]
 			}
+		},
+		"the-last-harvest": {
+			"name": "The Last Harvest",
+			"tagline": "Game kinh dị first-person pixel art, nơi mọi bề mặt, âm thanh và bầu trời đều sinh ra từ một seed.",
+			"description": "The Last Harvest là game kinh dị góc nhìn thứ nhất ở độ phân giải 320×180, viết bằng Rust với Bevy 0.20 và chơi được ngay trên trình duyệt qua WebAssembly. Cùng một nông trại nhỏ được quay lại bảy lần, mỗi chương là một ký ức khác nhau về nó: hình học không đổi, thứ đổi là bao nhiêu phần còn được nhớ và người chơi được phép làm gì. Trong repo không có một file ảnh, model hay âm thanh nào — mọi texture, sprite, chữ HUD và tiếng động đều do code sinh ra từ một seed 64-bit, nên game chỉ là một bundle wasm, không có pipeline đồ hoạ phía sau.",
+			"problem": "Sinh hoàn toàn bằng code thường để có thêm nội dung. Tôi muốn điều ngược lại: một nơi được nhớ lại chứ không phải được thiết kế. Nông trại vì thế được giữ cố định và rẻ để dựng, còn lớp procedural quyết định bao nhiêu phần của nó sống sót qua ký ức — nắng ấm và sương mỏng trong một ký ức hạnh phúc, mục nát và nứt toác khi bị huỷ hoại, gần như không còn gì khi đã bị lãng quên. Người chơi đi qua cùng một cái sân bảy lần và nhận ra nơi này đang bị lấy đi, chứ không phải được thêm vào.",
+			"features": [
+				"Bảy chương, một nông trại — cùng một hình học dưới bốn trạng thái ký ức (hạnh phúc, méo mó, huỷ hoại, lãng quên), tất cả do một ánh xạ chương duy nhất điều khiển",
+				"Ba kết thúc — một thật, một xấu, một bí mật; kết thúc bí mật chỉ mở khi đã nhặt được bức vẽ thứ tư ở chương 6",
+				"Mọi thứ đều sinh từ code — texture, bề mặt, font bitmap HUD 3×5 và toàn bộ âm thanh; repo không có asset nhị phân",
+				"Mục tiêu là các bit cờ — mỗi bước của chương là một cờ, vết nứt lối ra chỉ mở khi mọi cờ đã bật; chạm sớm thì HUD in ra bước còn thiếu",
+				"Save một dòng — `TLH1;seed;chapter;flags;items;endings` trong localStorage trên web hoặc file text trên native; save hỏng bị từ chối thay vì làm crash",
+				"Harvester luôn tiến gần — từ chương 3 nó rình ngoài sân, tới chương 6 thì đã đứng sẵn trong hầm",
+				"Desktop và cảm ứng — WASD và chuột trên desktop, hai ngón cái kiểu twin-stick trên điện thoại nằm ngang",
+				"Soi art ngay trong game — `cargo run -p asset_lab -- 42 32` đổ toàn bộ texture sinh ra ra file để kiểm tra bảng màu ngoài game"
+			],
+			"techStack": {
+				"label": "Công nghệ sử dụng",
+				"groups": [
+					"Engine — Bevy 0.20 và Rust 2024, biên dịch sang WebAssembly cho bản trình duyệt",
+					"Crate procedural — generator thuần seed vào, pixel ra, dựng trên value noise và fbm, tính chất tiling được bảo đảm ngay từ cấu trúc",
+					"Bảng màu thay cho nhánh code — đổi diện mạo một bề mặt là sửa một ramp màu, không bao giờ fork vòng lặp generator",
+					"Corruption chỉ một pass — một post-process duy nhất làm tối và nứt texture cho các chương bị huỷ hoại, không có biến thể riêng từng chương",
+					"Chữ — font bitmap 3×5 vẽ bằng code, không có font asset và không dùng `bevy_text` trong render path",
+					"Âm thanh — tổng hợp bằng Web Audio trong `web/src/audio.js`: mười cue và sáu bed ambience, không có file âm thanh",
+					"Phát hành — GitHub Actions build bản wasm release, publish một release bất biến có version, và một Cloudflare Worker phục vụ bản mới nhất"
+				]
+			},
+			"whatsNext": {
+				"label": "Tiếp theo",
+				"items": [
+					"Thêm trạng thái ký ức để một chương có thể mục dần giữa các nhịp, không chỉ lúc bắt đầu",
+					"Lời thì thầm đối thoại sinh tự động, phản ứng theo thứ người chơi đang mang",
+					"Chế độ chụp ảnh xuất đúng khung 320×180 ra PNG cho thư viện asset",
+					"Hỗ trợ tay cầm bên cạnh bàn phím, chuột và cảm ứng",
+					"Bản native dùng chung định dạng save, chia sẻ qua chuỗi save của bản trình duyệt",
+					"Thêm chương mới trên chính nông trại đó, vì chi phí hình học đã trả xong"
+				]
+			}
 		}
 	},
 	"projects": {

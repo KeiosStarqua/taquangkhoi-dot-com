@@ -13,7 +13,7 @@ Owns URL contracts, `head()` metadata, redirects, and the sitemap. Translation s
 - Canonical origin: `https://taquangkhoi.com`. Root is `/`. Other paths have no trailing slash.
 - Locales: `en` and `vi`, validated in `src/routes/$lang.tsx` (`SUPPORTED_LOCALES`). Any other `$lang` is `notFound()`.
 - `/` redirects to `/en`. `/about` redirects to `/en/about`. `/research` redirects to `/en/research`. `/connect` redirects to `/en/connect`.
-- Indexable pages: `/$lang`, `/$lang/about`, `/$lang/experience`, `/$lang/products`, `/$lang/research`, `/$lang/connect`, `/$lang/products/$productId` for product ids in `src/data/products.ts` (`opensen`, `yt-hunter`, `open-farm`).
+- Indexable pages: `/$lang`, `/$lang/about`, `/$lang/experience`, `/$lang/products`, `/$lang/research`, `/$lang/connect`, `/$lang/products/$productId` for product ids in `src/data/products.ts` (`opensen`, `yt-hunter`, `the-last-harvest`, `open-farm`).
 - `Person` JSON-LD is injected from the homepage route `head()` as `application/ld+json` (`name`, `alternateName`, `url`, `sameAs`, `jobTitle`, `worksFor`, `nationality`). Homepage `title`/`description` come from `meta.home` in the locale catalogs.
 - `/$lang/products/opensen` renders `OpenSenCaseStudy` from `src/features/opensen-case-study/`, with `title`/`description` from `products.opensen.caseStudy.meta`. Other product ids use the generic detail layout in `$productId.tsx`.
 - `/$lang/products` is the projects index (Products, Engineering, Open Source, Research). Optional search params `?category=products|engineering|open-source|research` and `?q=` drive the filter pills and search; canonical URL omits them.

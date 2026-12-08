@@ -17,6 +17,7 @@ export type ProjectVisualKind =
 	| "yt-hunter"
 	| "kon"
 	| "open-farm"
+	| "the-last-harvest"
 	| "pid-digitizer"
 	| "agent-workstation"
 	| "home-lab";
@@ -42,6 +43,7 @@ const visuals: Record<ProjectVisualKind, () => ReactNode> = {
 	"yt-hunter": TranscriptPanel,
 	kon: AgentGraph,
 	"open-farm": FarmScan,
+	"the-last-harvest": HarvestFrame,
 	"pid-digitizer": PidSheet,
 	"agent-workstation": AgentGraph,
 	"home-lab": ServicesTerminal,
@@ -272,6 +274,50 @@ function PidSheet() {
 				strokeWidth="1.6"
 			/>
 		</svg>
+	);
+}
+
+/**
+ * The Last Harvest card: the game HUD on a fixed dark panel, mirroring the
+ * in-game `CH.n`, memory state and objective lines. Colors are the fixed
+ * code-window palette so it stays dark in light mode.
+ */
+const HUD_CELL = 6;
+const HUD_PATH = [
+	"1111011111110111",
+	"1100011100011000",
+	"1000011100010000",
+	"1100000000110011",
+]
+	.flatMap((row, y) =>
+		[...row].flatMap((bit, x) =>
+			bit === "1"
+				? [
+						`M${x * HUD_CELL} ${y * HUD_CELL}h${HUD_CELL}v${HUD_CELL}h-${HUD_CELL}z`,
+					]
+				: [],
+		),
+	)
+	.join("");
+
+function HarvestFrame() {
+	return (
+		<DarkPanel>
+			<div className="p-3 font-mono text-[0.55rem] leading-relaxed">
+				<p className="m-0 text-[#d7fff4]">CH.7 THE LAST HARVEST</p>
+				<p className="m-0 text-[#93aeb3]">MEMORY: CORRUPTED</p>
+				<p className="m-0 text-[#93aeb3]">FIELD: 40%</p>
+				<svg
+					viewBox="0 0 96 24"
+					className="my-2 h-6 w-24"
+					aria-hidden="true"
+					fill="#3ee8c4"
+				>
+					<path d={HUD_PATH} />
+				</svg>
+				<p className="m-0 text-[#3ee8c4]">E - DESTROY THE RIFT</p>
+			</div>
+		</DarkPanel>
 	);
 }
 

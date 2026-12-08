@@ -53,6 +53,23 @@ export const products: Product[] = [
 		status: "active",
 	},
 	{
+		id: "the-last-harvest",
+		icon: "🕯️",
+		demo: "https://the-last-harvest.khoi0941.workers.dev/?utm_source=taquangkhoi.com",
+		tags: ["Bevy", "Rust", "WASM", "Procedural", "Pixel Horror"],
+		links: [
+			{
+				label: "Play in Browser",
+				href: "https://the-last-harvest.khoi0941.workers.dev/?utm_source=taquangkhoi.com",
+			},
+			{
+				label: "Source Code",
+				href: "https://github.com/KeiosStarqua/the-last-harvest",
+			},
+		],
+		status: "active",
+	},
+	{
 		id: "open-farm",
 		icon: "🌾",
 		demo: "https://openfarmgroup.com/?utm_source=taquangkhoi.com",

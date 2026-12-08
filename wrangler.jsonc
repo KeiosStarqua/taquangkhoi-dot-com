@@ -1,7 +1,11 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "taquangkhoi-profile-page",
+  "account_id": "6f0e8a84fd27c1b729460e099c94db00",
   "compatibility_date": "2025-09-02",
   "compatibility_flags": ["nodejs_compat"],
+  "vars": {
+    "KIRECTOR_PROJECT_ID": "f1f779c9-cbd5-4632-b6e4-fc6ef0ebe0a5"
+  },
   "main": "src/server.ts"
 }

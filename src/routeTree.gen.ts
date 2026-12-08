@@ -15,18 +15,25 @@ import { Route as AboutRouteImport } from './routes/about'
 import { Route as ConnectRouteImport } from './routes/connect'
 import { Route as DemoRouteImport } from './routes/demo'
 import { Route as ResearchRouteImport } from './routes/research'
+import { Route as ScreenplayRouteImport } from './routes/screenplay'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as LangIndexRouteImport } from './routes/$lang/index'
 import { Route as LangAboutRouteImport } from './routes/$lang/about'
 import { Route as LangConnectRouteImport } from './routes/$lang/connect'
 import { Route as LangExperienceRouteImport } from './routes/$lang/experience'
 import { Route as LangResearchRouteImport } from './routes/$lang/research'
+import { Route as ApiScreenplayStatusRouteImport } from './routes/api/screenplay-status'
 import { Route as ApiSentryExampleRouteImport } from './routes/api/sentry-example'
 import { Route as DemoAiChatRouteImport } from './routes/demo/ai-chat'
 import { Route as DemoAiImageRouteImport } from './routes/demo/ai-image'
 import { Route as DemoAiStructuredRouteImport } from './routes/demo/ai-structured'
 import { Route as DemoSentryRouteImport } from './routes/demo/sentry'
 import { Route as DemoStoreRouteImport } from './routes/demo/store'
+import { Route as ScreenplayIndexRouteImport } from './routes/screenplay/index'
+import { Route as ScreenplayCharactersRouteImport } from './routes/screenplay/characters'
+import { Route as ScreenplayLocationsRouteImport } from './routes/screenplay/locations'
+import { Route as ScreenplayReadRouteImport } from './routes/screenplay/read'
+import { Route as ScreenplayScenesRouteImport } from './routes/screenplay/scenes'
 import { Route as LangProductsIndexRouteImport } from './routes/$lang/products/index'
 import { Route as LangProductsProductIdRouteImport } from './routes/$lang/products/$productId'
 import { Route as DemoGuitarsIndexRouteImport } from './routes/demo/guitars/index'
@@ -67,6 +74,11 @@ const ResearchRoute = ResearchRouteImport.update({
   path: '/research',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ScreenplayRoute = ScreenplayRouteImport.update({
+  id: '/screenplay',
+  path: '/screenplay',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   id: '/sitemap.xml',
   path: '/sitemap.xml',
@@ -97,6 +109,11 @@ const LangResearchRoute = LangResearchRouteImport.update({
   path: '/research',
   getParentRoute: () => LangRoute,
 } as any)
+const ApiScreenplayStatusRoute = ApiScreenplayStatusRouteImport.update({
+  id: '/api/screenplay-status',
+  path: '/api/screenplay-status',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiSentryExampleRoute = ApiSentryExampleRouteImport.update({
   id: '/api/sentry-example',
   path: '/api/sentry-example',
@@ -126,6 +143,31 @@ const DemoStoreRoute = DemoStoreRouteImport.update({
   id: '/store',
   path: '/store',
   getParentRoute: () => DemoRoute,
+} as any)
+const ScreenplayIndexRoute = ScreenplayIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => ScreenplayRoute,
+} as any)
+const ScreenplayCharactersRoute = ScreenplayCharactersRouteImport.update({
+  id: '/characters',
+  path: '/characters',
+  getParentRoute: () => ScreenplayRoute,
+} as any)
+const ScreenplayLocationsRoute = ScreenplayLocationsRouteImport.update({
+  id: '/locations',
+  path: '/locations',
+  getParentRoute: () => ScreenplayRoute,
+} as any)
+const ScreenplayReadRoute = ScreenplayReadRouteImport.update({
+  id: '/read',
+  path: '/read',
+  getParentRoute: () => ScreenplayRoute,
+} as any)
+const ScreenplayScenesRoute = ScreenplayScenesRouteImport.update({
+  id: '/scenes',
+  path: '/scenes',
+  getParentRoute: () => ScreenplayRoute,
 } as any)
 const LangProductsIndexRoute = LangProductsIndexRouteImport.update({
   id: '/products/',
@@ -180,18 +222,25 @@ export interface FileRoutesByFullPath {
   '/connect': typeof ConnectRoute
   '/demo': typeof DemoRouteWithChildren
   '/research': typeof ResearchRoute
+  '/screenplay': typeof ScreenplayRouteWithChildren
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/$lang/about': typeof LangAboutRoute
   '/$lang/connect': typeof LangConnectRoute
   '/$lang/experience': typeof LangExperienceRoute
   '/$lang/research': typeof LangResearchRoute
+  '/api/screenplay-status': typeof ApiScreenplayStatusRoute
   '/api/sentry-example': typeof ApiSentryExampleRoute
   '/demo/ai-chat': typeof DemoAiChatRoute
   '/demo/ai-image': typeof DemoAiImageRoute
   '/demo/ai-structured': typeof DemoAiStructuredRoute
   '/demo/sentry': typeof DemoSentryRoute
   '/demo/store': typeof DemoStoreRoute
+  '/screenplay/characters': typeof ScreenplayCharactersRoute
+  '/screenplay/locations': typeof ScreenplayLocationsRoute
+  '/screenplay/read': typeof ScreenplayReadRoute
+  '/screenplay/scenes': typeof ScreenplayScenesRoute
   '/$lang/': typeof LangIndexRoute
+  '/screenplay/': typeof ScreenplayIndexRoute
   '/$lang/products/$productId': typeof LangProductsProductIdRoute
   '/demo/guitars/$guitarId': typeof DemoGuitarsGuitarIdRoute
   '/$lang/products/': typeof LangProductsIndexRoute
@@ -213,13 +262,19 @@ export interface FileRoutesByTo {
   '/$lang/connect': typeof LangConnectRoute
   '/$lang/experience': typeof LangExperienceRoute
   '/$lang/research': typeof LangResearchRoute
+  '/api/screenplay-status': typeof ApiScreenplayStatusRoute
   '/api/sentry-example': typeof ApiSentryExampleRoute
   '/demo/ai-chat': typeof DemoAiChatRoute
   '/demo/ai-image': typeof DemoAiImageRoute
   '/demo/ai-structured': typeof DemoAiStructuredRoute
   '/demo/sentry': typeof DemoSentryRoute
   '/demo/store': typeof DemoStoreRoute
+  '/screenplay/characters': typeof ScreenplayCharactersRoute
+  '/screenplay/locations': typeof ScreenplayLocationsRoute
+  '/screenplay/read': typeof ScreenplayReadRoute
+  '/screenplay/scenes': typeof ScreenplayScenesRoute
   '/$lang': typeof LangIndexRoute
+  '/screenplay': typeof ScreenplayIndexRoute
   '/$lang/products/$productId': typeof LangProductsProductIdRoute
   '/demo/guitars/$guitarId': typeof DemoGuitarsGuitarIdRoute
   '/$lang/products': typeof LangProductsIndexRoute
@@ -238,18 +293,25 @@ export interface FileRoutesById {
   '/connect': typeof ConnectRoute
   '/demo': typeof DemoRouteWithChildren
   '/research': typeof ResearchRoute
+  '/screenplay': typeof ScreenplayRouteWithChildren
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/$lang/about': typeof LangAboutRoute
   '/$lang/connect': typeof LangConnectRoute
   '/$lang/experience': typeof LangExperienceRoute
   '/$lang/research': typeof LangResearchRoute
+  '/api/screenplay-status': typeof ApiScreenplayStatusRoute
   '/api/sentry-example': typeof ApiSentryExampleRoute
   '/demo/ai-chat': typeof DemoAiChatRoute
   '/demo/ai-image': typeof DemoAiImageRoute
   '/demo/ai-structured': typeof DemoAiStructuredRoute
   '/demo/sentry': typeof DemoSentryRoute
   '/demo/store': typeof DemoStoreRoute
+  '/screenplay/characters': typeof ScreenplayCharactersRoute
+  '/screenplay/locations': typeof ScreenplayLocationsRoute
+  '/screenplay/read': typeof ScreenplayReadRoute
+  '/screenplay/scenes': typeof ScreenplayScenesRoute
   '/$lang/': typeof LangIndexRoute
+  '/screenplay/': typeof ScreenplayIndexRoute
   '/$lang/products/$productId': typeof LangProductsProductIdRoute
   '/demo/guitars/$guitarId': typeof DemoGuitarsGuitarIdRoute
   '/$lang/products/': typeof LangProductsIndexRoute
@@ -269,18 +331,25 @@ export interface FileRouteTypes {
     | '/connect'
     | '/demo'
     | '/research'
+    | '/screenplay'
     | '/sitemap.xml'
     | '/$lang/about'
     | '/$lang/connect'
     | '/$lang/experience'
     | '/$lang/research'
+    | '/api/screenplay-status'
     | '/api/sentry-example'
     | '/demo/ai-chat'
     | '/demo/ai-image'
     | '/demo/ai-structured'
     | '/demo/sentry'
     | '/demo/store'
+    | '/screenplay/characters'
+    | '/screenplay/locations'
+    | '/screenplay/read'
+    | '/screenplay/scenes'
     | '/$lang/'
+    | '/screenplay/'
     | '/$lang/products/$productId'
     | '/demo/guitars/$guitarId'
     | '/$lang/products/'
@@ -302,13 +371,19 @@ export interface FileRouteTypes {
     | '/$lang/connect'
     | '/$lang/experience'
     | '/$lang/research'
+    | '/api/screenplay-status'
     | '/api/sentry-example'
     | '/demo/ai-chat'
     | '/demo/ai-image'
     | '/demo/ai-structured'
     | '/demo/sentry'
     | '/demo/store'
+    | '/screenplay/characters'
+    | '/screenplay/locations'
+    | '/screenplay/read'
+    | '/screenplay/scenes'
     | '/$lang'
+    | '/screenplay'
     | '/$lang/products/$productId'
     | '/demo/guitars/$guitarId'
     | '/$lang/products'
@@ -326,18 +401,25 @@ export interface FileRouteTypes {
     | '/connect'
     | '/demo'
     | '/research'
+    | '/screenplay'
     | '/sitemap.xml'
     | '/$lang/about'
     | '/$lang/connect'
     | '/$lang/experience'
     | '/$lang/research'
+    | '/api/screenplay-status'
     | '/api/sentry-example'
     | '/demo/ai-chat'
     | '/demo/ai-image'
     | '/demo/ai-structured'
     | '/demo/sentry'
     | '/demo/store'
+    | '/screenplay/characters'
+    | '/screenplay/locations'
+    | '/screenplay/read'
+    | '/screenplay/scenes'
     | '/$lang/'
+    | '/screenplay/'
     | '/$lang/products/$productId'
     | '/demo/guitars/$guitarId'
     | '/$lang/products/'
@@ -356,7 +438,9 @@ export interface RootRouteChildren {
   ConnectRoute: typeof ConnectRoute
   DemoRoute: typeof DemoRouteWithChildren
   ResearchRoute: typeof ResearchRoute
+  ScreenplayRoute: typeof ScreenplayRouteWithChildren
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
+  ApiScreenplayStatusRoute: typeof ApiScreenplayStatusRoute
   ApiSentryExampleRoute: typeof ApiSentryExampleRoute
 }
 
@@ -404,6 +488,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ResearchRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/screenplay': {
+      id: '/screenplay'
+      path: '/screenplay'
+      fullPath: '/screenplay'
+      preLoaderRoute: typeof ScreenplayRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/sitemap.xml': {
       id: '/sitemap.xml'
       path: '/sitemap.xml'
@@ -446,6 +537,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LangResearchRouteImport
       parentRoute: typeof LangRoute
     }
+    '/api/screenplay-status': {
+      id: '/api/screenplay-status'
+      path: '/api/screenplay-status'
+      fullPath: '/api/screenplay-status'
+      preLoaderRoute: typeof ApiScreenplayStatusRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/sentry-example': {
       id: '/api/sentry-example'
       path: '/api/sentry-example'
@@ -487,6 +585,41 @@ declare module '@tanstack/react-router' {
       fullPath: '/demo/store'
       preLoaderRoute: typeof DemoStoreRouteImport
       parentRoute: typeof DemoRoute
+    }
+    '/screenplay/': {
+      id: '/screenplay/'
+      path: '/'
+      fullPath: '/screenplay/'
+      preLoaderRoute: typeof ScreenplayIndexRouteImport
+      parentRoute: typeof ScreenplayRoute
+    }
+    '/screenplay/characters': {
+      id: '/screenplay/characters'
+      path: '/characters'
+      fullPath: '/screenplay/characters'
+      preLoaderRoute: typeof ScreenplayCharactersRouteImport
+      parentRoute: typeof ScreenplayRoute
+    }
+    '/screenplay/locations': {
+      id: '/screenplay/locations'
+      path: '/locations'
+      fullPath: '/screenplay/locations'
+      preLoaderRoute: typeof ScreenplayLocationsRouteImport
+      parentRoute: typeof ScreenplayRoute
+    }
+    '/screenplay/read': {
+      id: '/screenplay/read'
+      path: '/read'
+      fullPath: '/screenplay/read'
+      preLoaderRoute: typeof ScreenplayReadRouteImport
+      parentRoute: typeof ScreenplayRoute
+    }
+    '/screenplay/scenes': {
+      id: '/screenplay/scenes'
+      path: '/scenes'
+      fullPath: '/screenplay/scenes'
+      preLoaderRoute: typeof ScreenplayScenesRouteImport
+      parentRoute: typeof ScreenplayRoute
     }
     '/$lang/products/': {
       id: '/$lang/products/'
@@ -608,6 +741,26 @@ const DemoRouteChildren: DemoRouteChildren = {
 
 const DemoRouteWithChildren = DemoRoute._addFileChildren(DemoRouteChildren)
 
+interface ScreenplayRouteChildren {
+  ScreenplayCharactersRoute: typeof ScreenplayCharactersRoute
+  ScreenplayLocationsRoute: typeof ScreenplayLocationsRoute
+  ScreenplayReadRoute: typeof ScreenplayReadRoute
+  ScreenplayScenesRoute: typeof ScreenplayScenesRoute
+  ScreenplayIndexRoute: typeof ScreenplayIndexRoute
+}
+
+const ScreenplayRouteChildren: ScreenplayRouteChildren = {
+  ScreenplayCharactersRoute: ScreenplayCharactersRoute,
+  ScreenplayLocationsRoute: ScreenplayLocationsRoute,
+  ScreenplayReadRoute: ScreenplayReadRoute,
+  ScreenplayScenesRoute: ScreenplayScenesRoute,
+  ScreenplayIndexRoute: ScreenplayIndexRoute,
+}
+
+const ScreenplayRouteWithChildren = ScreenplayRoute._addFileChildren(
+  ScreenplayRouteChildren,
+)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   LangRoute: LangRouteWithChildren,
@@ -615,7 +768,9 @@ const rootRouteChildren: RootRouteChildren = {
   ConnectRoute: ConnectRoute,
   DemoRoute: DemoRouteWithChildren,
   ResearchRoute: ResearchRoute,
+  ScreenplayRoute: ScreenplayRouteWithChildren,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
+  ApiScreenplayStatusRoute: ApiScreenplayStatusRoute,
   ApiSentryExampleRoute: ApiSentryExampleRoute,
 }
 export const routeTree = rootRouteImport

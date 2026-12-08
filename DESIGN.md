@@ -158,6 +158,16 @@ Inline entity names (Kon, True Technology) get a dashed mint underline. They ope
 
 Spec: `src/features/opensen-case-study/AGENTS.md`.
 
+### Screenplay experience (unlisted)
+
+`/screenplay` is its own cinematic surface: the portfolio header, footer, grid and glows are hidden; a compact sticky bar (brand, section tabs, theme toggle) replaces them. Tabs: Overview `/screenplay`, Screenplay `/screenplay/read`, Scene Index `/screenplay/scenes`, Characters `/screenplay/characters`, Locations `/screenplay/locations`. All are `noindex, nofollow`, out of the sitemap.
+
+- Overview: serif title, logline, genre/status chips, "Read Screenplay", mono meta (scenes, cues, dialogue, updated), a full synopsis panel, storyline (only when kirector has beats), stat tiles, character and location previews. The poster is a typographic panel; there is no cover asset in kirector.
+- Reader: continuous script, no scene cards, hairline scene separators, `id="scene-N"` anchors, IBM Plex Mono (Vietnamese glyphs; Courier Prime lacks them), an accent progress bar, font size (14–24, persisted) and previous/next scene controls in a floating bottom toolbar. Indentation drops below `md` so 375px stays readable.
+- Scene Index, Characters, Locations are typographic lists derived from the document: no invented bios, photos or runtime.
+- Script typography: `font-script` (IBM Plex Mono) for the body; cue at 18–37%, dialogue at 10%/86% → 25%/62%, parenthetical and transitions as in the screenplay.
+- Light mode uses the same tokens; the poster stays dark like the code window.
+
 ### Footer
 
 Top hairline, mono copyright, the social row. No large link columns.

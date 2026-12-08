@@ -97,6 +97,7 @@ When the user requests a durable behavior change, record it here or in the relev
 - Meta tags: TanStack Router `head()` on the route. Do not add `react-helmet` or another head library
 - After adding or renaming route files, run `pnpm dev` once so `src/routeTree.gen.ts` regenerates
 - Tests: Vitest via `pnpm test`. Config is `vitest.config.ts`, separate from the Cloudflare Vite config.
+- Screenplays on `/screenplay` are read live from the kirector API (`KIRECTOR_API_URL`, `KIRECTOR_API_TOKEN` as Wrangler secrets; `KIRECTOR_PROJECT_ID` in `wrangler.jsonc` vars) with a 60s edge cache, and fall back to the gitignored `src/data/screenplays.json` snapshot exported by `pnpm sync:screenplays`. Never read kirector's database directly. `noindex` is not access control: gate the route with Cloudflare Access if the script must not be public.
 - Git dependencies are pinned to a commit SHA. If one needs a build script (`prepare`), allow that exact tarball URL in `pnpm-workspace.yaml` `allowBuilds` (as done for `ascii.rest`). `latest` specifiers mean any lockfile write can bump TanStack packages; review the `pnpm-lock.yaml` diff after adding a dependency.
 
 ### Architecture Principles

@@ -13,6 +13,7 @@
     "format": "biome format",
     "lint": "biome lint",
     "check": "biome check",
+    "sync:screenplays": "node scripts/export-screenplays.mjs",
     "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {

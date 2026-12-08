@@ -92,6 +92,8 @@ function RootDocument({ children }: { children: React.ReactNode }) {
 		matches
 			.map((m) => (m.params as Record<string, string>).lang)
 			.find(Boolean) ?? "en";
+	// `/screenplay` is an unlisted cinematic reader with its own chrome.
+	const isScreenplay = matches.some((m) => m.routeId.startsWith("/screenplay"));
 
 	return (
 		<html lang={lang} suppressHydrationWarning>
@@ -99,10 +101,14 @@ function RootDocument({ children }: { children: React.ReactNode }) {
 				<script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
 				<HeadContent />
 			</head>
-			<body className="font-sans antialiased [overflow-wrap:anywhere] selection:bg-[rgba(62,232,196,0.28)]">
-				<Header />
+			<body
+				className={`font-sans antialiased [overflow-wrap:anywhere] selection:bg-[rgba(62,232,196,0.28)]${
+					isScreenplay ? " screenplay-body" : ""
+				}`}
+			>
+				{isScreenplay ? null : <Header />}
 				{children}
-				<Footer />
+				{isScreenplay ? null : <Footer />}
 				<TanStackDevtools
 					config={{
 						position: "bottom-right",

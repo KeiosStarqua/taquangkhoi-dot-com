@@ -558,6 +558,40 @@
 					"More chapters reusing the same farm, since the geometry budget is already paid for"
 				]
 			}
+		},
+		"unludix": {
+			"name": "Unludix",
+			"tagline": "An open source cloud arcade: open source games that run in your browser, with no install.",
+			"description": "Unludix puts open source games on the web. Each game is a package that boots on a single shared Linux base image inside the browser through unkernel.dev, so it runs on the player's own device instead of a streaming server. OpenTTD is the first game playable today, and the same base image is meant to carry Mindustry, Luanti, SuperTuxKart and Unciv next.",
+			"problem": "Cloud gaming charges for every minute of GPU time, and porting a game to the web one by one never scales. Unludix runs the game on the player's machine and ships games as packages on one shared image, so adding a game is a package, not a port. The hard part is not the port but distribution, retention and a fair business model: free to play, no ads inside gameplay, and revenue from the services around the game.",
+			"features": [
+				"Play in the browser — open a game page and play, with no install and no account for guests",
+				"One base image — every game boots the same Unludix OS, and a game is a package installed once onto the player's data disk",
+				"Local saves first — saves live in the browser's OPFS and stay free; cloud save is planned as an optional service",
+				"Clean play screen — /play pages take over the tab with no sidebar, ads or marketing popups",
+				"Compatibility check — the player tests for JSPI before booting and shows a warning instead of crashing",
+				"Static catalog — games are described in a typed registry, so pages and the player never hardcode a game"
+			],
+			"techStack": {
+				"label": "How it's built",
+				"groups": [
+					"Frontend — TanStack Start (React and TypeScript) on Cloudflare Workers",
+					"Runtime — unkernel.dev boots the OS image in the browser; the page is cross-origin isolated (COOP and COEP) for SharedArrayBuffer",
+					"Storage — base image and game packages on Cloudflare R2, with digests pinned in the registry and verified before install",
+					"OS image — one EROFS image built from a package list, with the graphics stack baked in and software rendering",
+					"Delivery — immutable versioned releases, and a worker served on its own domain"
+				]
+			},
+			"whatsNext": {
+				"label": "What's next",
+				"items": [
+					"More games on the same image, starting with Mindustry, Luanti, SuperTuxKart and Unciv",
+					"Cloud save to sync progress between devices",
+					"Private servers for persistent worlds, friends and mods",
+					"Game, category and library pages for search traffic",
+					"Move the asset bucket from a temporary r2.dev origin to a custom domain"
+				]
+			}
 		}
 	},
 	"projects": {

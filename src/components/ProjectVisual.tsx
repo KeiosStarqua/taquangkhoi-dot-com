@@ -18,6 +18,7 @@ export type ProjectVisualKind =
 	| "kon"
 	| "open-farm"
 	| "the-last-harvest"
+	| "unludix"
 	| "pid-digitizer"
 	| "agent-workstation"
 	| "home-lab";
@@ -44,6 +45,7 @@ const visuals: Record<ProjectVisualKind, () => ReactNode> = {
 	kon: AgentGraph,
 	"open-farm": FarmScan,
 	"the-last-harvest": HarvestFrame,
+	unludix: ArcadeShelf,
 	"pid-digitizer": PidSheet,
 	"agent-workstation": AgentGraph,
 	"home-lab": ServicesTerminal,
@@ -316,6 +318,39 @@ function HarvestFrame() {
 					<path d={HUD_PATH} />
 				</svg>
 				<p className="m-0 text-[#3ee8c4]">E - DESTROY THE RIFT</p>
+			</div>
+		</DarkPanel>
+	);
+}
+
+/**
+ * Unludix card: a launcher listing on a fixed dark panel. Only OpenTTD is
+ * playable today; the others are planned and drawn dimmed.
+ */
+const ARCADE_GAMES = [
+	{ name: "OpenTTD", ready: true },
+	{ name: "Mindustry", ready: false },
+	{ name: "Luanti", ready: false },
+] as const;
+
+function ArcadeShelf() {
+	return (
+		<DarkPanel>
+			<div className="p-3 font-mono text-[0.55rem] leading-relaxed">
+				<p className="m-0 text-[#d7fff4]">unludix / arcade</p>
+				{ARCADE_GAMES.map(({ name, ready }) => (
+					<p
+						key={name}
+						className={`m-0 ${ready ? "text-[#3ee8c4]" : "text-[#93aeb3]"}`}
+					>
+						{ready ? "> " : "  "}
+						{name}
+						{ready ? "  PLAY" : "  soon"}
+					</p>
+				))}
+				<p className="m-0 mt-2 text-[#93aeb3]">
+					no install · runs on your device
+				</p>
 			</div>
 		</DarkPanel>
 	);

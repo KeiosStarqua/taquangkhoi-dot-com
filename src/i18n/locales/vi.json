@@ -554,6 +554,40 @@
 					"Thêm chương mới trên chính nông trại đó, vì chi phí hình học đã trả xong"
 				]
 			}
+		},
+		"unludix": {
+			"name": "Unludix",
+			"tagline": "Cloud arcade mã nguồn mở: game mã nguồn mở chạy ngay trên trình duyệt, không cần cài đặt.",
+			"description": "Unludix đưa các game mã nguồn mở lên web. Mỗi game là một package, khởi động trên một base image Linux dùng chung ngay trong trình duyệt nhờ unkernel.dev, nên game chạy trên máy của người chơi chứ không phải trên server streaming. OpenTTD là game đầu tiên chơi được, và cùng base image đó sẽ chở tiếp Mindustry, Luanti, SuperTuxKart và Unciv.",
+			"problem": "Cloud gaming tính tiền từng phút GPU, còn port từng game lên web thì không mở rộng nổi. Unludix cho game chạy ngay trên máy người chơi và phát hành game dưới dạng package trên một image chung, nên thêm game là thêm package chứ không phải port lại. Nút thắt thật sự không phải việc port mà là phân phối, giữ chân người chơi và mô hình kinh doanh công bằng: miễn phí để chơi, không quảng cáo chen vào gameplay, doanh thu đến từ dịch vụ xung quanh game.",
+			"features": [
+				"Chơi ngay trên trình duyệt — mở trang game là chơi, không cần cài đặt, khách không cần tài khoản",
+				"Một base image — mọi game boot cùng một Unludix OS, game là package cài một lần lên data disk của người chơi",
+				"Ưu tiên save cục bộ — save nằm trong OPFS của trình duyệt và miễn phí; cloud save dự kiến là dịch vụ tuỳ chọn",
+				"Màn chơi sạch — trang /play chiếm trọn tab, không sidebar, không quảng cáo, không popup marketing",
+				"Kiểm tra tương thích — player kiểm tra JSPI trước khi boot và hiện cảnh báo thay vì crash",
+				"Catalog tĩnh — game được mô tả trong một registry có kiểu, trang và player không hardcode game nào"
+			],
+			"techStack": {
+				"label": "Công nghệ sử dụng",
+				"groups": [
+					"Frontend — TanStack Start (React và TypeScript) trên Cloudflare Workers",
+					"Runtime — unkernel.dev boot OS image ngay trong trình duyệt; trang được cô lập cross-origin (COOP và COEP) để dùng SharedArrayBuffer",
+					"Lưu trữ — base image và package game trên Cloudflare R2, digest được ghim trong registry và kiểm tra trước khi cài",
+					"OS image — một image EROFS dựng từ danh sách package, có sẵn graphics stack và render bằng phần mềm",
+					"Phát hành — release bất biến có version, worker chạy trên domain riêng"
+				]
+			},
+			"whatsNext": {
+				"label": "Tiếp theo",
+				"items": [
+					"Thêm game trên cùng image, bắt đầu với Mindustry, Luanti, SuperTuxKart và Unciv",
+					"Cloud save để đồng bộ tiến trình giữa các thiết bị",
+					"Private server cho thế giới lưu bền, bạn bè và mod",
+					"Trang game, danh mục và thư viện để lấy traffic tìm kiếm",
+					"Chuyển bucket asset từ origin r2.dev tạm sang domain riêng"
+				]
+			}
 		}
 	},
 	"projects": {

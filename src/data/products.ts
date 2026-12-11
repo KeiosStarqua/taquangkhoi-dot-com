@@ -70,6 +70,29 @@ export const products: Product[] = [
 		status: "active",
 	},
 	{
+		id: "unludix",
+		icon: "🕹️",
+		demo: "https://unludix.taquangkhoi.com/?utm_source=taquangkhoi.com",
+		tags: [
+			"Cloud Arcade",
+			"Open Source Games",
+			"WebAssembly",
+			"TanStack Start",
+			"Cloudflare",
+		],
+		links: [
+			{
+				label: "Website",
+				href: "https://unludix.taquangkhoi.com/?utm_source=taquangkhoi.com",
+			},
+			{
+				label: "Play OpenTTD",
+				href: "https://unludix.taquangkhoi.com/play/openttd?utm_source=taquangkhoi.com",
+			},
+		],
+		status: "active",
+	},
+	{
 		id: "open-farm",
 		icon: "🌾",
 		demo: "https://openfarmgroup.com/?utm_source=taquangkhoi.com",

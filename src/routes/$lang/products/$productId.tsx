@@ -266,7 +266,19 @@ function GenericProductDetail() {
 				<section className="island-shell p-6 sm:p-8">
 					<p className="island-kicker mb-3">{t("products.ideaBy.label")}</p>
 					<p className="text-base font-semibold text-[var(--sea-ink)]">
-						💡 {product.ideaBy}
+						💡{" "}
+						{product.ideaBy.href ? (
+							<a
+								href={product.ideaBy.href}
+								target="_blank"
+								rel="noreferrer"
+								className="underline underline-offset-4 transition hover:text-[var(--accent)]"
+							>
+								{product.ideaBy.name}
+							</a>
+						) : (
+							product.ideaBy.name
+						)}
 					</p>
 					<p className="mt-1 text-sm text-[var(--sea-ink-soft)]">
 						{t("products.ideaBy.note")}

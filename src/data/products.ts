@@ -6,7 +6,8 @@ export interface Product {
 	/** Live product URL, shown as "Live Demo" on the projects index. */
 	demo?: string;
 	status: "active" | "hackathon" | "open-source";
-	ideaBy?: string;
+	/** Original idea credit; `href` links the person's site when known. */
+	ideaBy?: { name: string; href?: string };
 }
 
 export const products: Product[] = [
@@ -68,6 +69,7 @@ export const products: Product[] = [
 			},
 		],
 		status: "active",
+		ideaBy: { name: "Do Nguyen", href: "https://donguyen.taquangkhoi.com/" },
 	},
 	{
 		id: "unludix",
@@ -116,7 +118,7 @@ export const products: Product[] = [
 			},
 		],
 		status: "hackathon",
-		ideaBy: "Henry Nguyen",
+		ideaBy: { name: "Henry Nguyen" },
 	},
 ];
 

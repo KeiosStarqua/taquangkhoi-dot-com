@@ -120,6 +120,19 @@ export const products: Product[] = [
 		status: "hackathon",
 		ideaBy: { name: "Henry Nguyen" },
 	},
+	{
+		id: "hackrack",
+		icon: "🏅",
+		demo: "https://hackrack.taquangkhoi.com/?utm_source=taquangkhoi.com",
+		tags: ["3D Printing", "CAD", "SolidCraft", "TanStack Start", "Cloudflare"],
+		links: [
+			{
+				label: "Website",
+				href: "https://hackrack.taquangkhoi.com/?utm_source=taquangkhoi.com",
+			},
+		],
+		status: "active",
+	},
 ];
 
 export function getProduct(id: string): Product | undefined {

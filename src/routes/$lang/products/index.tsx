@@ -12,6 +12,7 @@ import {
 	Globe,
 	Headphones,
 	type LucideIcon,
+	Medal,
 	MessagesSquare,
 	NotebookPen,
 	Package,
@@ -96,6 +97,7 @@ const cardMarks: Record<ProjectVisualKind, { icon: LucideIcon; tint: string }> =
 			tint: "bg-amber-500/15 text-amber-500",
 		},
 		unludix: { icon: Gamepad2, tint: "bg-violet-500/15 text-violet-400" },
+		hackrack: { icon: Medal, tint: "bg-sky-500/15 text-sky-400" },
 		"pid-digitizer": {
 			icon: ScanLine,
 			tint: "bg-sky-500/15 text-sky-400",

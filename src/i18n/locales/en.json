@@ -592,6 +592,33 @@
 					"Move the asset bucket from a temporary r2.dev origin to a custom domain"
 				]
 			}
+		},
+		"hackrack": {
+			"name": "HackRack",
+			"tagline": "A 3D-printable, parametric wall rack for hackathon medals, lanyards, and badges.",
+			"description": "HackRack is a 3D-printable wall display for hackathon swag. The first model is the Hackathon Medal Rack: a 240 × 240 mm wall plate with a recessed panel pocket, three hook rails carrying 21 hooks, and two top mounting holes. The model is built as a fully parametric SolidCraft design, and the site publishes it with an interactive 3D viewer plus STL, STEP, and CAD source downloads.",
+			"features": [
+				"Interactive 3D showcase — inspect the rack in the browser before printing",
+				"Parametric SolidCraft source — resize the plate, rails, hooks, and panel pocket by parameter",
+				"21 hooks across 3 rails — seven 26 mm-spaced hooks per rail with an 18 mm reach",
+				"Recessed panel pocket — holds an event plaque, label, or color insert flush with the plate",
+				"Print-ready and CAD exports — STL for slicing, STEP for CAD import, and hackrack.sc for editing"
+			],
+			"techStack": {
+				"label": "How it's built",
+				"groups": [
+					"CAD — parametric SolidCraft model with named dimensions, exported to STL and STEP",
+					"Web — TanStack Start (React and TypeScript) with an interactive 3D viewer",
+					"Delivery — Cloudflare Workers on hackrack.taquangkhoi.com"
+				]
+			},
+			"whatsNext": {
+				"label": "What's next",
+				"items": [
+					"More printable models in the catalog",
+					"Print profiles and mounting notes per model"
+				]
+			}
 		}
 	},
 	"projects": {

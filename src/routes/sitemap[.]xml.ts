@@ -95,6 +95,11 @@ export const Route = createFileRoute("/sitemap.xml")({
 						changefreq: "monthly",
 						priority: "0.7",
 					},
+					{
+						loc: `${CANONICAL_ORIGIN}/en/products/hackrack`,
+						changefreq: "monthly",
+						priority: "0.7",
+					},
 					// Vietnamese
 					{
 						loc: `${CANONICAL_ORIGIN}/vi`,
@@ -148,6 +153,11 @@ export const Route = createFileRoute("/sitemap.xml")({
 					},
 					{
 						loc: `${CANONICAL_ORIGIN}/vi/products/unludix`,
+						changefreq: "monthly",
+						priority: "0.7",
+					},
+					{
+						loc: `${CANONICAL_ORIGIN}/vi/products/hackrack`,
 						changefreq: "monthly",
 						priority: "0.7",
 					},

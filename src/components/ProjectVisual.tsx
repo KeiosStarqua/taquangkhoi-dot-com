@@ -19,6 +19,7 @@ export type ProjectVisualKind =
 	| "open-farm"
 	| "the-last-harvest"
 	| "unludix"
+	| "hackrack"
 	| "pid-digitizer"
 	| "agent-workstation"
 	| "home-lab";
@@ -46,6 +47,7 @@ const visuals: Record<ProjectVisualKind, () => ReactNode> = {
 	"open-farm": FarmScan,
 	"the-last-harvest": HarvestFrame,
 	unludix: ArcadeShelf,
+	hackrack: MedalRack,
 	"pid-digitizer": PidSheet,
 	"agent-workstation": AgentGraph,
 	"home-lab": ServicesTerminal,
@@ -456,5 +458,60 @@ function ServicesTerminal() {
 				/>
 			</div>
 		</DarkPanel>
+	);
+}
+
+/**
+ * HackRack card: the wall plate with a recessed panel pocket and three hook
+ * rails, drawn with theme tokens so it matches both light and dark modes.
+ */
+function MedalRack() {
+	const hooks = [44, 56, 68, 80, 92, 104, 116];
+	return (
+		<svg
+			viewBox="0 0 160 190"
+			className="h-full w-full"
+			fill="none"
+			aria-hidden="true"
+		>
+			<rect
+				x="28"
+				y="28"
+				width="104"
+				height="112"
+				rx="8"
+				fill="var(--bg-base)"
+				stroke="var(--sea-ink)"
+				strokeWidth="3"
+			/>
+			<rect
+				x="46"
+				y="42"
+				width="68"
+				height="20"
+				rx="2"
+				stroke="var(--accent)"
+				strokeWidth="1.6"
+			/>
+			{[70, 92, 114].map((y) => (
+				<g key={y}>
+					<path
+						d={`M40 ${y}h80`}
+						stroke="var(--sea-ink)"
+						strokeWidth="3"
+						strokeLinecap="round"
+					/>
+					{hooks.map((x) => (
+						<path
+							key={x}
+							d={`M${x} ${y}v6h5`}
+							stroke="var(--accent)"
+							strokeWidth="1.6"
+							strokeLinecap="round"
+						/>
+					))}
+				</g>
+			))}
+		</svg>
 	);
 }

@@ -588,6 +588,33 @@
 					"Chuyển bucket asset từ origin r2.dev tạm sang domain riêng"
 				]
 			}
+		},
+		"hackrack": {
+			"name": "HackRack",
+			"tagline": "Kệ treo tường in 3D, tham số hóa cho huy chương, dây đeo và huy hiệu hackathon.",
+			"description": "HackRack là kệ trưng bày in 3D cho chiến lợi phẩm hackathon. Mô hình đầu tiên là Hackathon Medal Rack: tấm treo tường 240 × 240 mm với hốc khắc chìm cho bảng tên, ba thanh treo gắn 21 móc và hai lỗ bắt vít trên cạnh trên. Mô hình được dựng hoàn toàn tham số trong SolidCraft, và trang web công bố nó với trình xem 3D tương tác cùng bản tải STL, STEP và mã nguồn CAD.",
+			"features": [
+				"Trình xem 3D tương tác — xem kệ trong trình duyệt trước khi in",
+				"Mã nguồn SolidCraft tham số — đổi kích thước tấm, thanh treo, móc và hốc bảng theo tham số",
+				"21 móc trên 3 thanh — bảy móc mỗi thanh, cách nhau 26 mm, vươn ra 18 mm",
+				"Hốc khắc chìm — giữ bảng sự kiện, nhãn hoặc miếng màu phẳng với mặt tấm",
+				"Xuất bản in và CAD — STL để cắt lớp, STEP để nhập CAD, hackrack.sc để chỉnh sửa"
+			],
+			"techStack": {
+				"label": "Công nghệ sử dụng",
+				"groups": [
+					"CAD — mô hình SolidCraft tham số với các kích thước có tên, xuất ra STL và STEP",
+					"Web — TanStack Start (React và TypeScript) với trình xem 3D tương tác",
+					"Phát hành — Cloudflare Workers trên hackrack.taquangkhoi.com"
+				]
+			},
+			"whatsNext": {
+				"label": "Tiếp theo",
+				"items": [
+					"Thêm nhiều mô hình in được vào danh mục",
+					"Hồ sơ in và hướng dẫn treo cho từng mô hình"
+				]
+			}
 		}
 	},
 	"projects": {

@@ -83,7 +83,7 @@ When the user requests a durable behavior change, record it here or in the relev
 - Site: personal portfolio for Tạ Quang Khôi (alias Keios Starqua)
 - Canonical domain: `https://taquangkhoi.com` (pages use `/` for root; no trailing slash elsewhere)
 - Repo: `taquangkhoi.github.io`
-- Deploy: Cloudflare Workers, `pnpm run deploy` (`wrangler.jsonc`, worker `taquangkhoi-profile-page`)
+- Deploy: Cloudflare Workers, `just deploy` (or `pnpm run deploy`; `wrangler.jsonc`, worker `taquangkhoi-profile-page`)
 - Live app is `src/`. `legacy/` and `archive/` are historical and are not the deployed app
 
 ### Tooling

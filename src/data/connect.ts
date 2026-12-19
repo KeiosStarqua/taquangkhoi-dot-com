@@ -15,6 +15,7 @@ export type ContactLinkId =
 	| "email"
 	| "codeberg"
 	| "github"
+	| "tangled"
 	| "orcid"
 	| "linkedin"
 	| "kofi"
@@ -43,6 +44,12 @@ export const contactLinks: readonly ContactLink[] = [
 		label: "GitHub",
 		href: "https://github.com/TaQuangKhoi",
 		display: "github.com/TaQuangKhoi",
+	},
+	{
+		id: "tangled",
+		label: "Tangled",
+		href: "https://tangled.org/taquangkhoi.tngl.sh",
+		display: "tangled.org/taquangkhoi.tngl.sh",
 	},
 	{
 		id: "orcid",

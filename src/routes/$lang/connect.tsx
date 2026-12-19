@@ -22,6 +22,7 @@ import {
 	KofiIcon,
 	LinkedInIcon,
 	OrcidIcon,
+	TangledIcon,
 	XIcon,
 } from "#/components/BrandIcons";
 import ConnectTerminal from "#/components/ConnectTerminal";
@@ -54,6 +55,7 @@ const linkIcons: Record<
 	email: { icon: MailIcon, tint: "text-[var(--accent)]" },
 	codeberg: { icon: CodebergIcon, tint: "text-[#2185d0]" },
 	github: { icon: GithubIcon, tint: "text-[var(--sea-ink)]" },
+	tangled: { icon: TangledIcon, tint: "text-[var(--sea-ink)]" },
 	orcid: { icon: OrcidIcon, tint: "text-[#a6ce39]" },
 	linkedin: { icon: LinkedInIcon, tint: "text-[#0a66c2]" },
 	kofi: { icon: KofiIcon, tint: "text-[#ff5e5b]" },

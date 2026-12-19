@@ -1,10 +1,22 @@
-import { GithubIcon, KofiIcon, LinkedInIcon, XIcon } from "./BrandIcons";
+import {
+	GithubIcon,
+	KofiIcon,
+	LinkedInIcon,
+	TangledIcon,
+	XIcon,
+} from "./BrandIcons";
 
 const links = [
 	{
 		label: "GitHub",
 		href: "https://github.com/TaQuangKhoi",
 		icon: GithubIcon,
+		size: 16,
+	},
+	{
+		label: "Tangled",
+		href: "https://tangled.org/taquangkhoi.tngl.sh",
+		icon: TangledIcon,
 		size: 16,
 	},
 	{
